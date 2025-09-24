@@ -1,0 +1,29 @@
+{
+  "name": "IPTV Player Pro Repository",
+  "description": "Repository personal pentru IPTV Player Pro pe webOS TV",
+  "author": "IPTV Developer",
+  "contact": "support@example.com",
+  "apps": [
+    {
+      "id": "com.iptv.player.pro",
+      "title": "IPTV Player Pro",
+      "description": "Professional IPTV streaming application for LG Smart TV with Xtream Codes API support",
+      "icon": "https://YOUR_SITE_NAME.netlify.app/icon.png",
+      "ipkUrl": "https://YOUR_SITE_NAME.netlify.app/com.iptv.player.pro_1.0.0_all.ipk",
+      "category": "media",
+      "version": "1.0.0",
+      "vendor": "IPTV Developer",
+      "size": 5242880,
+      "minOSVersion": "3.0.0",
+      "supportedArchitectures": ["all"],
+      "changelog": {
+        "1.0.0": [
+          "Prima versiune stabilă",
+          "Suport pentru Xtream Codes API",
+          "Player video integrat",
+          "Interfață optimizată pentru TV"
+        ]
+      }
+    }
+  ]
+}

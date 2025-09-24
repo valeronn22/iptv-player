@@ -1,0 +1,66 @@
+====================================
+URL-URI PENTRU HOMEBREW CHANNEL
+====================================
+
+După ce ai făcut deploy pe unul din serviciile de mai jos,
+folosește URL-ul corespunzător în Homebrew Channel:
+
+1. GITHUB PAGES (Recomandat)
+   https://YOUR_USERNAME.github.io/iptv-homebrew-repo/manifest.json
+   
+   Înlocuiește YOUR_USERNAME cu username-ul tău GitHub
+   Exemplu: https://johndoe.github.io/iptv-homebrew-repo/manifest.json
+
+2. NETLIFY
+   https://YOUR_SITE_NAME.netlify.app/manifest.json
+   
+   După deploy, Netlify îți va da un nume aleator sau poți alege unul
+   Exemplu: https://iptv-player-repo.netlify.app/manifest.json
+
+3. VERCEL
+   https://YOUR_PROJECT.vercel.app/manifest.json
+   
+   Similar cu Netlify
+   Exemplu: https://iptv-repo.vercel.app/manifest.json
+
+4. GITLAB PAGES
+   https://YOUR_USERNAME.gitlab.io/iptv-homebrew-repo/manifest.json
+   
+   Similar cu GitHub Pages
+
+5. SERVER LOCAL (Pentru testare)
+   http://IP_PC:8080/manifest.json
+   
+   Înlocuiește IP_PC cu adresa IP a computerului tău
+   Exemplu: http://192.168.1.100:8080/manifest.json
+
+====================================
+VERIFICARE REPOSITORY
+====================================
+
+După deployment, verifică că repository-ul funcționează:
+
+1. Deschide URL-ul manifest.json în browser
+2. Trebuie să vezi conținutul JSON
+3. Verifică și că poți accesa:
+   - URL/icon.png
+   - URL/com.iptv.player.pro_1.0.0_all.ipk
+
+====================================
+PROBLEME COMUNE
+====================================
+
+1. "Failed to fetch repository"
+   - Verifică că URL-ul este corect
+   - Asigură-te că site-ul folosește HTTPS (nu HTTP)
+   - Verifică că manifest.json este accesibil public
+
+2. "Invalid manifest format"
+   - Verifică că manifest.json este valid JSON
+   - Folosește https://jsonlint.com pentru validare
+
+3. "Failed to download IPK"
+   - Verifică că fișierul .ipk este în același folder
+   - Verifică că URL-ul din manifest.json este corect
+
+====================================

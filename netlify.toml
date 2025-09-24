@@ -1,0 +1,33 @@
+# Configurare automată pentru Netlify
+# Acest fișier asigură setările corecte pentru repository
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Methods = "GET, HEAD, OPTIONS"
+    Access-Control-Allow-Headers = "*"
+
+[[headers]]
+  for = "/*.json"
+  [headers.values]
+    Content-Type = "application/json"
+    Cache-Control = "public, max-age=300"
+
+[[headers]]
+  for = "/*.ipk"
+  [headers.values]
+    Content-Type = "application/vnd.webos.ipk"
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Content-Type = "image/png"
+    Cache-Control = "public, max-age=86400"
+
+# Redirectare index.html pentru vizualizare web
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200

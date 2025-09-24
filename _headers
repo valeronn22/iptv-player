@@ -1,0 +1,17 @@
+/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Access-Control-Allow-Headers: *
+  X-Content-Type-Options: nosniff
+
+/*.json
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+
+/*.ipk
+  Content-Type: application/vnd.webos.ipk
+  Access-Control-Allow-Origin: *
+
+/*.png
+  Content-Type: image/png
+  Access-Control-Allow-Origin: *
